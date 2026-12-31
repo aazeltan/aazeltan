@@ -1,48 +1,29 @@
-<!-- PROFILE HEADER -->
-<!-- <p align="center">  -->
-  <!-- TODO: Replace the image link below with your own professional headshot -->
-  <!-- <img src="YOUR_IMAGE_URL_HERE" alt="Aazel Tan" width="160" style="border-radius: 50%;"> -->
-</p>
+# Hi, I'm Aazel 👋
 
-<h1 align="center">Hi, I'm Aazel 👋</h1>
+I'm a data scientist on the Ads Infra team at Meta, based in San Francisco. I work on experiments, metrics and dashboards that help the team decide how much computing power to use for ads.
 
-<p align="center">
-  <!-- TODO: Replace with your actual LinkedIn URL -->
-  <a href="https://www.linkedin.com/in/aazeltan/">LinkedIn</a> ·
-  <a href="mailto:aazeltan@gmail.com">Email</a>
-</p>
+Outside of work, I build things with data and AI. You can see more on [my website](https://aazeltan.github.io), which also has a pixel apartment you can look around.
 
----
+## Projects
 
-## 👩🏻‍💻 About Me
+- **[Singapore Flat Price Predictor](https://github.com/aazeltan/sg-property-price)** ([try it](https://sg-property-price.vercel.app)): estimates what an HDB resale flat is worth and explains why. The model was trained on 247,000 recent sales and is off by 3.55% on average.
+- **[Does the Judge Decide Who Over-Refuses?](https://github.com/aazeltan/overrefusal-judges)**: tests whether the choice of automatic judge changes how often an AI model seems to refuse safe prompts. On the same answers, Gemma's refusal rate was 3.2% under one judge and 12.7% under another. Made with [Megan](https://github.com/megantwt).
+- **[Financial Prediction from Market Mood](https://github.com/aazeltan/market-mood-to-financial-moves)**: predicts the S&P 500's next-day open from past prices and the mood of 53,000+ news headlines. This was a team project for Break Through Tech AI Studio.
 
-I’m a data-focused student interested in using **AI and data science to solve real-world problems**.  
-Right now, I’m exploring:
+## Experience
 
-- 🧠 **Machine learning & AI** – building models that are practical, not just theoretical  
-- 📊 **Data analysis** – turning messy data into insights and stories  
-- 🌏 **Social impact** – using tech in areas like education, access, and equity  
+- **Data Scientist, Ads Infra** at Meta (2026 – present)
+- **AI Product Manager Intern** at Exponent (2025 – 2026): worked on a course recommendation chatbot and built a pipeline that turns interview calls into lessons
+- **Data Science Intern, Business Messaging** at Meta (2025): worked out why click-to-message ads on Reels led to fewer conversations than the same ads in Feed
+- **AI Product Manager Intern** at Handshakes (2024)
 
-In the past, I’ve worked on projects involving:
+## Skills
 
-- Recently built projects in **NLP**, **predictive modeling for stock prices**, and data storytelling.
-- I enjoy creating impact-focused tools that help people make better decisions or understand complex information more easily.
+- **Languages:** Python, SQL
+- **Data science:** A/B testing, metric design, deep-dive analysis, data pipelines, dashboards
+- **Machine learning:** LightGBM, XGBoost, SHAP, Hugging Face, LLM evaluation
+- **Building:** FastAPI, Vercel, LLM APIs, Claude Code
 
-Outside of tech, I care a lot about **democratizing access to opportunities** and making complex systems easier for people to navigate.
+## Say hi
 
----
-
-## 🛠️ Skills & Tools
-
-**Languages:** Python, SQL, [R/Java/others if relevant]  
-**Data & ML:** pandas, NumPy, scikit-learn, [PyTorch / TensorFlow if applicable]  
-**Tools:** Jupyter / Colab, Git & GitHub, [VS Code, etc.]  
-**Interests:** machine learning, data storytelling, experiment design, product analytics  
-
-
-## 📬 Contact
-
-- ✉️ Email: aazeltan@gmail.com  
-- 🔗 LinkedIn:   <a href="https://www.linkedin.com/in/aazeltan/">LinkedIn</a> 
-
-I’m open to opportunities in **data science, ML, and product management** roles where I can learn fast, contribute to real projects, and work with supportive teams.
+[Website](https://aazeltan.github.io) · [LinkedIn](https://www.linkedin.com/in/aazeltan/)
